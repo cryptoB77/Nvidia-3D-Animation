@@ -1,0 +1,41 @@
+AI Bubble Explained: The Month AI Lost $2 Trillion — credits, sources and notes
+Facts as of December 11, 2026. Not financial advice.
+
+VOICE
+- Narration: ElevenLabs, voice "Christian - Warm Documentary Narrator" (eleven_v4), generated 2026-12-11 on the owner's Creator plan.
+
+VISUALS
+- All characters, charts, icons and animation: drawn in code (Remotion, StickStory pack).
+- Background paintings (boardroom, trading floor, Capitol, data hall): AI-generated with Nano Banana Pro via Kie.ai, 2026-11-30.
+- Jensen Huang caricature drawn from reference photos (photos are NOT shown in the video):
+  - "File:Jensen Huang (cropped).jpg", Wikimedia Commons, Prime Minister's Office (India), GODL-India licence.
+  - "File:Jensen Huang Stanford 2026-04-30 010 (cropped).jpg", Wikimedia Commons, User:Anderseidesvik, CC BY-SA 4.0.
+- Company logos (NVIDIA, Amazon, Google, Microsoft, Meta) are trademarks of their owners, shown for identification (news commentary).
+- US map outline: historical-basemaps (world_2010.geojson) by A. Ourednik, github.com/aourednik/historical-basemaps.
+- Sound effects: StickStory pack library. No music.
+
+ON-SCREEN NOTES
+- Stock chart paths (Nasdaq, NVIDIA) are ILLUSTRATIVE: their shape follows reported moves; they are not exact price data.
+- "Every bar is a company" ranking chart is illustrative.
+- Quotes marked "paraphrased" summarise public statements; quotes marked "as reported" come from news coverage.
+- The SEC matter is described as an inquiry reported by Reuters; no finding of wrongdoing has been made.
+- Reports about a foreign intelligence effort describe Huang as a target; they are not allegations against him.
+
+SOURCES (for the description)
+- Reuters (via Investing.com): AI trades' wild November ride batters Nasdaq; SEC staff examining NVIDIA accounting (Nov 20, 2026)
+- NPR (Nov 5, 2026) · Financial Times via Yahoo Finance · Axios (Nov 20; November monthly close) · 24/7 Wall St (Nov 20)
+- NVIDIA board statement (nvidianews.nvidia.com) · SEC 8-K filings 0001045810-26-000082 and -000090
+- CNN (Nov 17; Nov 23 live; Nov 29; "Nvidia's $1.5 trillion boardroom blunder" analysis, Nov 23-24)
+- CNBC (Nov 12, Nov 23, Nov 24) · Yahoo Finance (NVIDIA +31% day; losing streak) · BigGo Finance · Fox Business · Invezz (Nov 30) · Forbes (Nov 30)
+- The Star / GV Wire (midterms and data-centre stocks) · Fast Company (Micron, SanDisk) · Quartz (Gallup poll on data centres)
+- AI Weekly / Averin / Tech Insider (2026 capex guidance) · Al Jazeera (Oct 23)
+- Tom's Hardware · The Motley Fool · Yahoo Finance (Steve Eisman) — bubble debate, Grantham and Eisman remarks
+- Early December updates: NVIDIA -7.8% on Dec 4; Huang testimony to the House (Dec 1) and Senate Banking Committee (Dec 3); Nasdaq 100 -4.7% and NVIDIA -25.5% in November (Axios).
+
+MUSIC
+Original instrumental score generated with Suno (model V5) via Kie.ai on 11 Dec 2026, for this video only.
+Kie task IDs (keep as proof of generation for any Content ID dispute):
+  A (Tension, 0:00-2:09)    1a6a10cb98c327fafcc38cfc80a64b99  version 2 used
+  B (Boardroom, 2:09-5:12)  66d95acc3e057a7b4859fca5fa97f620  version 1 used
+  C (Twist, 5:12-5:56)      fea4d76bcdf4cbf31122f5bf0568f640  version 1 used
+  D (Verdict, 5:56-end)     2d2650aa52fa0a8b6e5f48a5f86d57aa  version 1 used
