@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:02,480
+One election helped wipe two trillion
+
+2
+00:00:02,480 --> 00:00:04,390
+dollars off AI stocks.
+
+3
+00:00:04,600 --> 00:00:06,620
+The reason is your power bill.
+
+4
+00:00:06,970 --> 00:00:08,130
+On November third,
+
+5
+00:00:08,130 --> 00:00:10,370
+Democrats won control of both houses
+
+6
+00:00:10,370 --> 00:00:11,290
+of Congress.
+
+7
+00:00:11,480 --> 00:00:13,600
+Data centers eat enormous amounts
+
+8
+00:00:13,600 --> 00:00:15,500
+of power, and in many towns,
+
+9
+00:00:15,500 --> 00:00:17,900
+people blame them for rising bills.
+
+10
+00:00:18,110 --> 00:00:19,480
+So when they won,
+
+11
+00:00:19,560 --> 00:00:21,070
+investors did the math.
+
+12
+00:00:21,420 --> 00:00:23,580
+More rules, slower building,
+
+13
+00:00:23,680 --> 00:00:24,950
+fewer chips sold.
+
+14
+00:00:25,330 --> 00:00:26,470
+On November fifth,
+
+15
+00:00:26,470 --> 00:00:28,670
+the slide turned into a rout.
+
+16
+00:00:28,820 --> 00:00:31,090
+The Nasdaq fell more than five percent
+
+17
+00:00:31,090 --> 00:00:32,200
+in one day.
+
+18
+00:00:32,420 --> 00:00:34,310
+Somewhere between two trillion and
+
+19
+00:00:34,310 --> 00:00:35,950
+two and a half trillion dollars
+
+20
+00:00:35,950 --> 00:00:37,890
+in value, wiped out.
+
+21
+00:00:38,210 --> 00:00:39,100
+A week later,
+
+22
+00:00:39,100 --> 00:00:41,470
+the same market lost its most famous
+
+23
+00:00:41,470 --> 00:00:42,240
+CEO.

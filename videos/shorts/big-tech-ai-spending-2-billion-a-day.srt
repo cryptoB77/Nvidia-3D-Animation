@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:02,380
+Big Tech plans to spend two billion
+
+2
+00:00:02,380 --> 00:00:04,510
+dollars a day on AI.
+
+3
+00:00:04,900 --> 00:00:07,220
+Amazon, Alphabet, Microsoft,
+
+4
+00:00:07,220 --> 00:00:09,290
+and Meta plan to spend about seven
+
+5
+00:00:09,290 --> 00:00:11,600
+hundred thirty billion dollars this
+
+6
+00:00:11,600 --> 00:00:12,570
+year alone.
+
+7
+00:00:12,730 --> 00:00:13,680
+To picture that,
+
+8
+00:00:13,680 --> 00:00:15,930
+it is about two billion dollars,
+
+9
+00:00:15,980 --> 00:00:17,370
+every single day,
+
+10
+00:00:17,370 --> 00:00:18,810
+for a whole year.
+
+11
+00:00:18,940 --> 00:00:20,450
+That's up roughly seventy-seven
+
+12
+00:00:20,450 --> 00:00:21,910
+percent from last year.
+
+13
+00:00:22,230 --> 00:00:24,340
+Most of that money buys one thing:
+
+14
+00:00:24,590 --> 00:00:25,350
+chips.
+
+15
+00:00:25,470 --> 00:00:27,260
+Mostly NVIDIA chips.
+
+16
+00:00:27,430 --> 00:00:30,480
+Each top AI chip costs tens of thousands
+
+17
+00:00:30,480 --> 00:00:32,350
+of dollars, and a big data center
+
+18
+00:00:32,350 --> 00:00:34,000
+can need hundreds of thousands of
+
+19
+00:00:34,000 --> 00:00:34,380
+them.
+
+20
+00:00:34,620 --> 00:00:36,480
+The bill arrives years before the
+
+21
+00:00:36,480 --> 00:00:37,340
+profits.
+
+22
+00:00:37,520 --> 00:00:39,920
+That gap is what cracked in November.
