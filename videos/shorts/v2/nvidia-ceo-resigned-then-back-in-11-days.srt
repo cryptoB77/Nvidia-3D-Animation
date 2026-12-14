@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:02,090
+NVIDIA's CEO resigned.
+
+2
+00:00:02,410 --> 00:00:03,560
+Eleven days later,
+
+3
+00:00:03,610 --> 00:00:04,550
+he was back.
+
+4
+00:00:04,810 --> 00:00:06,800
+On Monday, November twenty-third,
+
+5
+00:00:06,800 --> 00:00:08,580
+the board reversed itself.
+
+6
+00:00:08,780 --> 00:00:10,000
+Huang was back.
+
+7
+00:00:10,240 --> 00:00:11,680
+The board said it had heard from
+
+8
+00:00:11,680 --> 00:00:13,110
+senior levels of the U.S.
+
+9
+00:00:13,110 --> 00:00:14,870
+government, and was confident his
+
+10
+00:00:14,870 --> 00:00:17,080
+return posed no national security
+
+11
+00:00:17,080 --> 00:00:17,650
+risk.
+
+12
+00:00:17,870 --> 00:00:20,260
+NVIDIA stock jumped thirty-one percent
+
+13
+00:00:20,260 --> 00:00:21,020
+that day.
+
+14
+00:00:21,140 --> 00:00:23,440
+About nine hundred fifty-two billion
+
+15
+00:00:23,440 --> 00:00:24,630
+dollars in value,
+
+16
+00:00:24,630 --> 00:00:26,400
+added in a single session.
+
+17
+00:00:26,740 --> 00:00:28,410
+So in eleven days,
+
+18
+00:00:28,410 --> 00:00:30,120
+NVIDIA lost its founder,
+
+19
+00:00:30,220 --> 00:00:31,390
+lost a fortune,
+
+20
+00:00:31,420 --> 00:00:33,250
+and then got its founder back.
+
+21
+00:00:33,430 --> 00:00:35,550
+And one report about the SEC sent
+
+22
+00:00:35,550 --> 00:00:37,700
+the stock down about twelve percent
+
+23
+00:00:37,700 --> 00:00:38,640
+in a day.
+
+24
+00:00:38,950 --> 00:00:41,920
+The full story is in AI Bubble Explained:
+
+25
+00:00:42,090 --> 00:00:44,060
+What Really Happened in November.
