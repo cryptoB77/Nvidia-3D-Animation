@@ -1,0 +1,55 @@
+DRAWN TO TECH - 3 trailer Shorts, VERSION 3 (fix round 2, the last round, 2026-12-14; files in videos/shorts/v3/) for "AI Bubble Explained: What Really Happened in November" (https://youtu.be/4W8zSwXS7zA)
+Facts as of Dec 11, 2026 (news re-checked Dec 14, 2026).
+
+FILES
+A  nvidia-ceo-resigned-then-back-in-11-days.mp4      (shorts-ai-bubble-a)
+B  election-wiped-2-trillion-ai-stocks-power-bills.mp4 (shorts-ai-bubble-b)
+C  big-tech-ai-spending-2-billion-a-day.mp4          (shorts-ai-bubble-c)
+1080x1920, 30 fps, H.264 + AAC, master about -14 LUFS.
+Lengths (v3): A 45.33 s, B 45.00 s, C 44.47 s.
+END CARD for the long ("AI Bubble Explained: What Really Happened in November", 8-minute explainer) from the first word of the
+spoken pointer to the end: A 39.67 s, B 40.70 s, C 40.10 s. Title lines appear one at a time
+on the spoken title words (A: AI 41.07, Explained 41.77, What 42.80, November 44.07; B: AI 42.74, Explained 43.61, then
+43.90 and 44.15; C: AI 42.33, Explained 43.10, then 43.38 and 43.62); slow push-in +3 %, green rule draws in 0.5 s,
+label glow breathes; all four lines sit ghosted at 20 % from the card's first frame. Short B's -$2T counter re-timed to land on "two trillion" (31.80 s) after the silence trim, counting from -$1T.
+
+VOICE
+ElevenLabs eleven_v4, "Christian - Warm Documentary Narrator" (KMLpM4tgKxYUlv81Ue0p), one take per Short.
+A 278 + B 296 + C 284 = 858 plan credits, plus 77 for the Short A last-line re-voice (2026-12-14) = 935 plan credits, $0 extra.
+FIX ROUND 1 (2026-12-14): one new take per Short of the last two sentences (closing line + spoken pointer), same voice, model and
+default settings: A 123 + B 98 + C 67 = 288 plan credits, $0 extra. Running total for the three Shorts: 1,223 plan credits, $0 extra.
+FIX ROUND 2 (2026-12-14): Short A re-voiced from "So in eleven days" to the end in one take (127 plan credits, $0 extra;
+running total 1,350), spliced at 26.70 s (silent gap, -90 dB), level matched within 0.5 dB. New close: "Before that, one report about
+the SEC sent the stock down about twelve percent in a day." (makes clear the Nov 20 drop came before the Nov 23 return).
+Short B: only silent pauses between sentences shortened to 0.22 s (9 pauses, 1.77 s) plus 0.03 s of tail; no word cut or re-voiced.
+Short C: the chips scene (27.3-34.3 s) rebuilt: one chip lands on "Each", a word tag "TENS OF THOUSANDS $ EACH", the chip multiplies
+into a grid on "hundreds", labels "HUNDREDS OF THOUSANDS / PER DATA CENTER", tagged "Illustrative" (the old "x 100,000s" figure is gone).
+Spliced at the quietest point: A 33.42 s, B 38.14 s, C 37.27 s (15 ms crossfade, level matched within 0.6 dB).
+New close of Short A: "And one report about the SEC sent the stock down about twelve percent in a day." (replaces "And it all
+started to come apart with one report about the SEC.", which was wrong: the board inquiry began Nov 8, the resignation was Nov 12,
+the Reuters SEC report came Nov 20). On-screen question now "WHAT HIT THE STOCK?".
+Spoken pointers: A "The full story is in AI Bubble Explained: What Really Happened in November." B "I broke down all three cracks
+in AI Bubble Explained." C "All three cracks are explained in AI Bubble Explained."
+Round 0: Short A last line changed from "But the first thing that sank the stock was one report about the SEC." to "And it all started to come apart with one report about the SEC." (fact fix: the Reuters SEC report was Nov 20, after the Nov 11-12 resignation). Same voice, same model; spliced in a silent gap at 33.44 s.
+
+MUSIC (original, AI-generated with Suno via Kie.ai for the long; reused, no new generation)
+A uses cue C v1 (Kie task fea4d76bcdf4cbf31122f5bf0568f640) from 8.19 s
+B uses cue B v1 (Kie task 66d95acc3e057a7b4859fca5fa97f620) from 7.62 s
+C uses cue A v2 (Kie task 1a6a10cb98c327fafcc38cfc80a64b99) from 7.51 s
+Keep these task ids as proof if a Content ID claim ever appears.
+
+PICTURES
+All animation code-drawn (Remotion). Backgrounds: Nano Banana Pro images made for the long (Kie.ai).
+Jensen Huang shown only as a neutral caricature. Logos (NVIDIA, Amazon, Google, Microsoft, Meta) are used as news references.
+Sound effects: StickStory pack library.
+
+SOURCES
+NVIDIA CEO resigned Nov 11-12 and was reinstated Nov 23 (11 days): NVIDIA SEC 8-K filing and press release.
+Board statement (paraphrased on screen): NVIDIA board, Nov 23, 2026.
+NVIDIA +31% and about $952B added in one session: CNBC, CNN, Nov 23, 2026.
+Board investigation began Nov 8; CEO resigned Nov 12: NVIDIA SEC 8-K and press release.
+SEC accounting inquiry: Reuters, Nov 20, 2026; NVIDIA closed about 12% lower that day (Yahoo Finance, 24/7 Wall St; 11.5-14% by source). An inquiry is not a finding of wrongdoing.
+Nov 5 rout, Nasdaq down more than 5%, about $2T-$2.5T wiped out: NPR, Nov 5, 2026; FT / Dow Jones (-5.5%, about $2.5T).
+Democrats won both houses of Congress, Nov 3, 2026; data-center power and electricity-bill backlash: NPR, FT, MIT Technology Review, Fortune.
+Big Tech AI spending about $730B in 2026, up roughly 77%: Q3 2026 guidance as aggregated by AI Weekly, Averin, Tech Insider.
+Charts are illustrative paths, not exact price data.
